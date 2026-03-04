@@ -1,0 +1,67 @@
+/* Both HTML pages share a single CSS file. I have achieved page-specific styling by assigning unique classes to the <body> element 
+and targeting those classes in CSS. This has ensured maintainability and reduced duplication of styles. */
+
+/* Hero Banner */
+
+.hero {
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+	font-weight: bold;
+	}
+
+/* Product Grid */
+/* =========================
+   GENERAL PAGE STYLING
+   ========================= */
+
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+/* =========================
+   PRODUCT CARD HOVER EFFECT
+   ========================= */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Slight zoom on hover */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Price styling */
+.price {
+    font-weight: bold;
+    color: darkgreen;
+}
+
+/* Filter button spacing */
+.filter-btn {
+    margin: 5px;
+}
+
+/* Contact Page */
+
+.Contact body {
+    font-family: Arial, sans-serif;
+}
+
+.Contact card {
+    border-radius: 10px;
+}
+
+.Contact h3 {
+    font-weight: 600;
+}
+
+.Contact textarea {
+    resize: vertical;
+}

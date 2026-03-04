@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<title>Outdoor Gear Store</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<!-- Bootstrap CSS -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+		<!-- External CSS -->
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+	<body>
+
+		<div class="container my-4">
+	
+			<h1 class="text-center mb-4">Outdoor Gear Store</h1>
+			
+
+			<!-- Category Filter Buttons -->
+		<div class="text-center mb-4">
+			<a href="index.html" class="btn btn-outline-secondary">Home</a>
+			<button class="btn btn-success filter-btn" data-category="all">All</button>
+			<button class="btn btn-outline-success filter-btn" data-category="Camping">Camping</button>
+			<button class="btn btn-outline-success filter-btn" data-category="Clothing">Clothing</button>
+			<button class="btn btn-outline-success filter-btn" data-category="Footwear">Footwear</button>
+		</div>
+
+		<!-- =========================
+         PRODUCT GRID (Responsive)
+         col-lg-3 = 4 per row desktop
+         col-md-4 = 3 per row tablet
+         col-sm-6 = 2 per row mobile
+         ============================= -->
+
+		<div class="row">
+
+			<!-- Camping -->
+			<div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Camping">
+				<div class="card h-100">
+						<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-bulat-5678622.jpg" class="card-img-top">
+					<div class="card-body">
+						<h5>2-Person Tent</h5>
+						<p>Lightweight waterproof tent.</p>
+						<p class="price">€120</p>
+					</div>
+				</div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Camping">
+            <div class="card h-100">
+                <img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\base layer.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Sleeping Bag</h5>
+                    <p>All-season sleeping bag.</p>
+                    <p class="price">€80</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Camping">
+            <div class="card h-100">
+                <img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-liam-moore-3589601-11351814.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5>Camping Stove</h5>
+                    <p>Portable gas stove.</p>
+                    <p class="price">€60</p>
+                </div>
+            </div>
+        </div>
+
+    
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Camping">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\backpack.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Backpack 50L</h5><p>Durable hiking pack.</p><p class="price">€95</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Camping">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-uriel-mont-6271638.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Camping Chair</h5>
+				<p>Foldable outdoor chair.</p>
+				<p class="price">€40</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Camping">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-pixabay-262042.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Lantern</h5>
+				<p>Rechargeable LED lantern.</p>
+				<p class="price">€30</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Camping">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-tima-miroshnichenko-6831179.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Cooler Box</h5><p>Insulated food cooler.</p><p class="price">€55</p>
+            </div></div>
+        </div>
+
+        <!-- Clothing -->
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Clothing">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-rachel-claire-5531437.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Waterproof Jacket</h5><p>Rain protection.</p><p class="price">€110</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Clothing">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\fleece.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Fleece Hoodie</h5><p>Warm fleece layer.</p><p class="price">€65</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Clothing">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\gloves.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Thermal Gloves</h5><p>Cold weather gloves.</p><p class="price">€25</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Clothing">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-steph-quernemoen-1753277641-34449725.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Hiking Hat</h5><p>Sun protection hat.</p><p class="price">€20</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Clothing">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-anna-nekrashevich-8532616.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Outdoor T-Shirt</h5><p>Breathable fabric.</p><p class="price">€30</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Clothing">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-cottonbro-5370911.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Rain Pants</h5><p>Waterproof trousers.</p><p class="price">€75</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Clothing">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-kristingroth2-57684.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Insulated Vest</h5><p>Lightweight warmth.</p><p class="price">€85</p>
+            </div></div>
+        </div>
+
+        <!-- Footwear -->
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Footwear">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-alexasfotos-2271261.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Hiking Boots</h5><p>All-terrain boots.</p><p class="price">€140</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Footwear">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\trail shoes.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Trail Shoes</h5><p>Lightweight running shoes.</p><p class="price">€120</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Footwear">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\sandals.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Sandals</h5><p>Comfortable outdoor sandals.</p><p class="price">€50</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Footwear">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-thatguycraig000-1467574.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Winter Boots</h5><p>Snow-resistant boots.</p><p class="price">€160</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Footwear">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-tuongchopper-32898993.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Climbing Shoes</h5><p>High grip shoes.</p><p class="price">€130</p>
+            </div></div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 product" data-category="Footwear">
+            <div class="card h-100">
+				<img src="C:\Users\josep\OneDrive\Desktop\Web Design and Client-Side Scripting\CA\Adventure Gear Co\Images\pexels-zeleboba-26893166.jpg" class="card-img-top">
+			<div class="card-body">
+                <h5>Walking Trainers</h5><p>Everyday comfort.</p><p class="price">€90</p>
+            </div></div>
+        </div>
+
+    </div>
+
+		<!-- Gear Checklist Toggle -->
+
+			<div class="text-center mt-4">
+				<button id="toggleChecklist" class="btn btn-outline-success">
+				Show Gear Checklist
+				</button>
+
+				<div id="checklist" class="mt-3" style="display:none;">
+					<ul class="list-group">
+						<li class="list-group-item">Tent</li>
+						<li class="list-group-item">Sleeping Bag</li>
+						<li class="list-group-item">Backpack</li>
+						<li class="list-group-item">Boots</li>
+						<li class="list-group-item">Jacket</li>
+					</ul>
+				</div>
+			</div>
+
+		</div>
+
+		<!-- External JavaScript -->
+		<script src="script.js"></script>
+
+	</body>
+</html>
+
+
+<!-- References: Stock images downloaded from pexel.com
+				Bootstrap: https://getbootstrap.com/docs/5.3/components/card/
+						   https://getbootstrap.com/docs/5.3/components/carousel/
+						   
+				w3Schools: https://www.w3schools.com/tags/ref_eventattributes.asp
+				
+				YouTube/w3Schools: https://www.youtube.com/watch?v=it1rTvBcfRg&list=PLP9IO4UYNF0VdAajP_5pYG-jG2JRrG72s -->
+						   
